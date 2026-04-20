@@ -22,6 +22,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\Messages\FIX44\QuickFix.FIX44.csproj" />
     <ProjectReference Include="..\..\QuickFIXn\QuickFix.csproj" />
   </ItemGroup>
 
@@ -37,6 +38,51 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.Logging" Version="8.0.1" />
     <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\spec\fix\FIX40.xml">
+      <Link>spec\fix\FIX40.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\fix\FIX41.xml">
+      <Link>spec\fix\FIX41.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\fix\FIX42.xml">
+      <Link>spec\fix\FIX42.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\fix\FIX43.xml">
+      <Link>spec\fix\FIX43.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\fix\FIX44.xml">
+      <Link>spec\fix\FIX44.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\fix\FIX50.xml">
+      <Link>spec\fix\FIX50.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\fix\FIX50SP1.xml">
+      <Link>spec\fix\FIX50SP1.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\fix\FIX50SP2.xml">
+      <Link>spec\fix\FIX50SP2.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\fix\FIXT11.xml">
+      <Link>spec\fix\FIXT11.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\test\comments.xml">
+      <Link>spec\test\comments.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\test\FIX43_dup_enum.xml">
+      <Link>spec\test\FIX43_dup_enum.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\test\group_begins_group.xml">
+      <Link>spec\test\group_begins_group.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\test\msg_type_test.xml">
+      <Link>spec\test\msg_type_test.xml</Link>
+    </Content>
+    <Content Include="..\..\spec\test\required_is_optional.xml">
+      <Link>spec\test\required_is_optional.xml</Link>
+    </Content>
   </ItemGroup>
 
 </Project>
